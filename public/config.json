@@ -1,0 +1,11 @@
+{
+  "initialMoney": 1500,
+  "diceSides": 6,
+  "startBonus": 200,
+  "taxRate": 0.1,
+  "rentMultiplier": 1.0,
+  "upgradeRentFactor": 0.5,
+  "diceCooldown": 1000,
+  "levelLimit": 3,
+  "jailCooldown": 300000
+}
