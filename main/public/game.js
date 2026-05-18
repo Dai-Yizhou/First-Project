@@ -304,9 +304,9 @@ function sendChatMessage() {
 // 发送按钮点击
 sendChatBtn.addEventListener('click', sendChatMessage);
 
-// 回车发送
+// Ctrl/Cmd+Enter 发送
 chatInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
+    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
         e.preventDefault();
         sendChatMessage();
     }
